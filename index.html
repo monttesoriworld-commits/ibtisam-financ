@@ -648,9 +648,9 @@ h1{font-size:17px;margin:0 0 4px}.sub{font-size:9px;color:#555}
 .doc-title{text-align:left}.doc-title strong{display:block;font-size:18px;margin-bottom:4px}.doc-title span{font-size:10px}
 .edit-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:8px 0;background:#fff7fa;border:1px solid #e8a9c2;border-radius:6px;padding:7px;flex:0 0 auto}
 .edit-grid label{font-size:9px;color:#555;display:block}.edit-grid input{width:100%;padding:6px;border:1px solid #bbb;border-radius:4px;font:inherit;font-size:11px}
-.meta{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:5mm 0 3mm;flex:0 0 auto;align-items:stretch}
-.box{border:1px solid #bbb;padding:3mm 4mm;border-radius:4px}.box h3{font-size:10px;margin:0 0 3mm;border-bottom:1px solid #ddd;padding-bottom:2mm;text-align:center}
-.line{display:flex;justify-content:space-between;gap:8px;font-size:9px;margin:2mm 0}.line b{font-size:9px}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:2mm 0 1.5mm;flex:0 0 auto;align-items:stretch}
+.box{border:1px solid #bbb;padding:2mm 3mm;border-radius:4px}.box h3{font-size:10px;margin:0 0 1.5mm;border-bottom:1px solid #ddd;padding-bottom:1mm;text-align:center}
+.line{display:flex;justify-content:space-between;gap:8px;font-size:9px;margin:1mm 0}.line b{font-size:9px}
 .section{font-size:10px;font-weight:bold;margin:2mm 0 2mm;text-align:right;flex:0 0 auto}
 table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:9px;flex:0 0 auto;direction:rtl}
 th,td{border:1px solid #999;padding:1.5mm 1mm;text-align:center;vertical-align:middle;line-height:1.2;font-size:10px}
@@ -672,8 +672,8 @@ th{background:#f1f1f1;font-size:10px;font-weight:bold}
 .signatures{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:auto;padding:0 5mm;height:31mm;min-height:31mm;max-height:31mm;flex:0 0 31mm}
 .signature{width:48%;font-size:10px;text-align:right}.signature img{display:block;width:145px;height:48px;object-fit:contain;object-position:right center;margin-top:3px;border-bottom:1px solid #777;padding-bottom:3px}
 .stamp{width:94px;height:94px;object-fit:contain;transform:rotate(-9deg);opacity:.92;mix-blend-mode:multiply;filter:contrast(1.08) saturate(1.08);border:0!important;padding:0!important}
-.footer{position:static;margin-top:0;width:100%;border-top:2px solid #d98eaa;padding-top:2mm;text-align:center;color:#555;font-size:7px;flex:0 0 auto}
-.address-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.7mm 2mm;font-size:6.5px;line-height:1.15;text-align:right}.address-grid span{white-space:nowrap}.footer-legal{grid-column:1/-1;text-align:center;border-top:1px solid #ddd;margin-top:.3mm;padding-top:.5mm;font-size:6.5px;line-height:1.1;white-space:nowrap}
+.footer{position:static;margin-top:0;width:100%;border-top:2px solid #d98eaa;padding-top:1mm;text-align:center;color:#555;font-size:6px;flex:0 0 auto}
+.address-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.25mm 1mm;font-size:5.7px;line-height:1.02;text-align:right}.address-grid span{white-space:nowrap}.footer-legal{display:none!important}
 .edit-date:focus,.edit-status:focus,.edit-price:focus,.edit-grid input:focus{outline:1px solid #d98eaa;background:#fff7fa}
 .print-ready .edit-grid{display:none!important}.editing .edit-grid{display:grid!important}
 @media screen and (max-width:760px){.page{transform-origin:top center;width:210mm;max-width:none;margin:10px auto}.actions{position:sticky}}
@@ -683,16 +683,90 @@ th{background:#f1f1f1;font-size:10px;font-weight:bold}
   body{display:block!important;position:relative!important}
   body>*:not(main.page){display:none!important}
   .actions,.edit-grid,main.special-report .edit-grid{display:none!important;visibility:hidden!important}
-  main.special-report{display:block!important;width:210mm!important;height:297mm!important;min-height:297mm!important;max-height:297mm!important;margin:0!important;padding:7mm 10mm 5mm!important;position:relative!important;inset:auto!important;overflow:hidden!important;box-sizing:border-box!important;box-shadow:none!important;transform:none!important;zoom:1!important;break-before:avoid!important;break-after:avoid!important;page-break-before:avoid!important;page-break-after:avoid!important;break-inside:avoid!important;page-break-inside:avoid!important}
+  main.special-report{display:block!important;width:210mm!important;height:288mm!important;min-height:288mm!important;max-height:288mm!important;margin:0!important;padding:5mm 9mm 4mm!important;position:relative!important;inset:auto!important;overflow:hidden!important;box-sizing:border-box!important;box-shadow:none!important;transform:none!important;zoom:1!important;break-before:avoid!important;break-after:avoid!important;page-break-before:avoid!important;page-break-after:avoid!important;break-inside:avoid!important;page-break-inside:avoid!important}
   main.special-report .head,main.special-report .meta,main.special-report .section,main.special-report table,main.special-report .summary,main.special-report .note{break-inside:avoid!important;page-break-inside:avoid!important}
-  main.special-report .signatures{position:absolute!important;left:10mm!important;right:10mm!important;bottom:18mm!important;width:auto!important;margin:0!important;padding:0 5mm!important;display:flex!important;align-items:center!important;height:31mm!important;min-height:31mm!important;max-height:31mm!important;flex:none!important;box-sizing:border-box!important}
+  main.special-report .signatures{position:absolute!important;left:10mm!important;right:10mm!important;bottom:13mm!important;width:auto!important;margin:0!important;padding:0 4mm!important;display:flex!important;align-items:center!important;height:20mm!important;min-height:20mm!important;max-height:20mm!important;flex:none!important;box-sizing:border-box!important}
   main.special-report .signature{width:48%!important}
   main.special-report .stamp{width:113px!important;height:113px!important;max-width:113px!important;max-height:113px!important}
-  main.special-report .footer{position:absolute!important;left:10mm!important;right:10mm!important;bottom:8mm!important;width:auto!important;height:auto!important;max-height:9mm!important;margin:0!important;padding-top:1mm!important;display:block!important;flex:none!important;box-sizing:border-box!important;overflow:hidden!important}
+  main.special-report .footer{position:absolute!important;left:10mm!important;right:10mm!important;bottom:3mm!important;width:auto!important;height:7mm!important;min-height:7mm!important;max-height:7mm!important;margin:0!important;padding-top:.5mm!important;display:block!important;flex:none!important;box-sizing:border-box!important;overflow:hidden!important}
   main.special-report .edit-date,main.special-report .edit-status,main.special-report .edit-price{appearance:none!important;-webkit-appearance:none!important;border:0!important;background:transparent!important;color:#171717!important;pointer-events:none!important;font:inherit!important;font-size:9.5px!important;padding:0!important;box-shadow:none!important}
   main.special-report select.edit-status{background-image:none!important;text-align:center!important;text-align-last:center!important}
   main.special-report input.edit-date::-webkit-calendar-picker-indicator{display:none!important;-webkit-appearance:none!important}
   main.special-report input.edit-date::-webkit-date-and-time-value{text-align:center!important}
+}
+/* One physical A4 sheet per child's attendance report (regular and special modes). */
+@media print {
+  @page { size: A4 portrait; margin: 0; }
+  html, body {
+    width: 210mm !important; height: 297mm !important;
+    min-height: 297mm !important; max-height: 297mm !important;
+    margin: 0 !important; padding: 0 !important;
+    overflow: hidden !important; background: #fff !important;
+    print-color-adjust: exact !important; -webkit-print-color-adjust: exact !important;
+  }
+  body { display: block !important; position: relative !important; }
+  body > *:not(main.page) { display: none !important; }
+  .actions, main.page .edit-grid { display: none !important; visibility: hidden !important; }
+  main.page, main.page.special-report {
+    display: flex !important; flex-direction: column !important;
+    position: relative !important; inset: auto !important;
+    width: 210mm !important; height: 297mm !important;
+    min-height: 297mm !important; max-height: 297mm !important;
+    margin: 0 !important; padding: 5mm 9mm 3mm !important;
+    box-sizing: border-box !important; overflow: hidden !important;
+    box-shadow: none !important; transform: none !important; zoom: 1 !important;
+    break-before: avoid !important; page-break-before: avoid !important;
+    break-after: avoid !important; page-break-after: avoid !important;
+    break-inside: avoid !important; page-break-inside: avoid !important;
+  }
+  main.page .head, main.page .meta, main.page .section,
+  main.page table, main.page .summary, main.page .note,
+  main.page .signatures, main.page .footer {
+    break-inside: avoid !important; page-break-inside: avoid !important;
+  }
+  main.page .head { flex: 0 0 auto !important; padding-bottom: 3mm !important; }
+  main.page .meta { flex: 0 0 auto !important; margin: 1.5mm 0 1mm !important; gap: 2mm !important; }
+  main.page .box { padding: 1.5mm 2.5mm !important; }
+  main.page .box h3 { margin-bottom: 1mm !important; padding-bottom: .7mm !important; }
+  main.page .line { margin: .7mm 0 !important; }
+  main.page .section { flex: 0 0 auto !important; margin: 1mm 0 1.2mm !important; }
+  main.page table { flex: 0 0 auto !important; width: 100% !important; margin: 0 !important; }
+  main.page th, main.page td { padding: 1mm .8mm !important; line-height: 1.15 !important; }
+  main.page.special-report tbody tr { height: 6.4mm !important; }
+  main.page .summary { flex: 0 0 auto !important; margin: 2mm 0 0 !important; gap: 2px !important; }
+  main.page .summary div { padding: 1.8mm .8mm !important; }
+  main.page .summary b { margin-bottom: .6mm !important; }
+  main.page .note { flex: 0 0 auto !important; margin-top: 1.5mm !important; padding: 1.2mm 2mm !important; }
+  main.page .signatures {
+    position: static !important; left: auto !important; right: auto !important; bottom: auto !important;
+    width: 100% !important; flex: 0 0 27mm !important;
+    height: 27mm !important; min-height: 27mm !important; max-height: 27mm !important;
+    margin: auto 0 0 !important; padding: 0 4mm !important;
+    display: flex !important; align-items: center !important;
+    box-sizing: border-box !important; overflow: hidden !important;
+  }
+  main.page .signature { width: 48% !important; }
+  main.page .stamp {
+    width: 113px !important; height: 113px !important;
+    max-width: 113px !important; max-height: 113px !important;
+    object-fit: contain !important;
+  }
+  main.page .footer {
+    position: static !important; left: auto !important; right: auto !important; bottom: auto !important;
+    display: block !important; width: 100% !important;
+    flex: 0 0 7mm !important; height: 7mm !important;
+    min-height: 7mm !important; max-height: 7mm !important;
+    margin: 0 !important; padding-top: .5mm !important;
+    box-sizing: border-box !important; overflow: hidden !important;
+  }
+  main.page .edit-date, main.page .edit-status, main.page .edit-price {
+    appearance: none !important; -webkit-appearance: none !important;
+    border: 0 !important; background: transparent !important;
+    color: #171717 !important; pointer-events: none !important;
+    box-shadow: none !important; padding: 0 !important;
+  }
+  main.page select.edit-status { background-image: none !important; text-align: center !important; text-align-last: center !important; }
+  main.page input.edit-date::-webkit-calendar-picker-indicator { display: none !important; }
 }
 </style></head><body><div class="actions"><strong style="align-self:center;margin-inline-end:auto">${editMode ? "وضع التعديل: عدّل البيانات ثم اختر الإجراء" : "تقرير جاهز"}</strong><button type="button" onclick="printReportNow()">طباعة</button><button type="button" onclick="saveReportPDF()">حفظ PDF</button><button type="button" onclick="window.close()">إغلاق</button></div><main class="page ${editMode ? "editing" : "print-ready"} ${specialMode ? "special-report" : ""}"><header class="head"><div class="brand"><img src="${IBTISAM_LOGO_DATA}" alt="شعار المركز"><div><h1>مركز ابتسام لرياض الأطفال</h1><div class="sub">مؤسسة ابتسام محمد الزهراني</div><div class="sub">الرقم الموحد للمنشأة: 7049059848</div></div></div><div class="doc-title"><strong>${specialMode?'كشف حضور الجلسات':'تقرير إثبات حضور الجلسات'}</strong><span>رقم التقرير: ${reportNo}</span></div></header>
   <div class="edit-grid"><label>اسم الطفلة<input id="editChild" value="${safe(child.name)}"></label><label>فترة التقرير<input id="editPeriod" type="month" value="${month}"></label><label>بداية الاشتراك<input id="editStart" type="date" value="${safe(child.startDate||'')}"></label><label>نهاية الاشتراك<input id="editEnd" type="date" value="${safe(child.endDate||'')}"></label></div>
@@ -712,8 +786,7 @@ th{background:#f1f1f1;font-size:10px;font-weight:bold}
   <div class="note">يشهد مركز ابتسام لرياض الأطفال بأن هذا التقرير مستخرج من سجل تحضير الجلسات المسجل لدى المركز للفترة الموضحة أعلاه. وتظهر حالة كل جلسة وفق البيانات المعروضة في هذا التقرير.</div>
   <div class="signatures"><div class="signature"><b>توقيع المديرة</b><img src="${IBTISAM_SIGNATURE_DATA}" alt="توقيع المديرة ابتسام"><div class="sub">ابتسام الزهراني</div></div><img class="stamp" src="${IBTISAM_STAMP_DATA}" alt="ختم مركز ابتسام"></div><footer class="footer"><div class="address-grid">
  <span>المدينة: <b>الطائف</b></span><span>الحي: <b>حي الخباب</b></span><span>الشارع: <b>أبو خثيمة</b></span><span>رقم المبنى: <b>4207</b></span>
- <span>الرقم الفرعي: <b>8347</b></span><span>الرمز البريدي: <b>26711</b></span><span>العنوان المختصر: <b>TIAB4207</b></span><span>الدولة: <b>المملكة العربية السعودية</b></span>
-  <span class="footer-legal">مؤسسة ابتسام محمد الزهراني · مركز ابتسام لرياض الأطفال · الرقم الموحد 7049059848</span></div></footer></main>
+ <span>الرقم الفرعي: <b>8347</b></span><span>الرمز البريدي: <b>26711</b></span><span>العنوان المختصر: <b>TIAB4207</b></span><span>الدولة: <b>المملكة العربية السعودية</b> · مؤسسة ابتسام محمد الزهراني · الرقم الموحد 7049059848</span></div></footer></main>
   <scr${'ipt'}>function printReportNow(){document.title='كشف حضور جلسات - '+(document.getElementById('outChild')?.textContent||'مركز ابتسام');window.print()}function saveReportPDF(){document.title='كشف حضور جلسات - '+(document.getElementById('outChild')?.textContent||'مركز ابتسام');window.print()}function updateReport(){const val=id=>document.getElementById(id)?.value??'';const childName=val('editChild')||'—',period=val('editPeriod')||'—',start=val('editStart')||'—',end=val('editEnd')||'—';const outChild=document.getElementById('outChild'),outPeriod=document.getElementById('outPeriod'),outStart=document.getElementById('outStart'),outEnd=document.getElementById('outEnd');if(outChild)outChild.textContent=childName;if(outPeriod)outPeriod.textContent=period;if(outStart)outStart.textContent=start;if(outEnd)outEnd.textContent=end;let a=0,b=0,c=0,d=0,e=0,totalPrice=0;document.querySelectorAll('tbody tr').forEach(tr=>{const sel=tr.querySelector('select.edit-status');const status=sel?sel.value:'pending';if(status==='attended')a++;else if(status==='absent')b++;else if(status==='sick_leave')d++;else if(status==='vacation')e++;else c++;const price=Number(tr.querySelector('.edit-price')?.value||0);totalPrice+=Number.isFinite(price)?price:0;const dateInput=tr.querySelector('.edit-date');const weekday=tr.querySelector('.weekday');if(dateInput&&dateInput.value&&weekday){const dt=new Date(dateInput.value+'T12:00:00');weekday.textContent=dt.toLocaleDateString('ar-SA-u-ca-gregory',{weekday:'long'})}});document.getElementById('countAttended').textContent=a;document.getElementById('countAbsent').textContent=b;document.getElementById('countPending').textContent=c;const sick=document.getElementById('countSick'),vac=document.getElementById('countVacation');if(sick)sick.textContent=d;if(vac)vac.textContent=e;const total=document.getElementById('totalSessionPrice');if(total)total.textContent=totalPrice.toLocaleString('en-US')}document.querySelectorAll('.edit-grid input,.edit-status,.edit-date,.edit-price').forEach(el=>el.addEventListener('input',updateReport));document.querySelectorAll('.edit-grid input,.edit-status,.edit-date,.edit-price').forEach(el=>el.addEventListener('change',updateReport));updateReport();</scr${'ipt'}></body></html>`);
   w.document.close();
 }
